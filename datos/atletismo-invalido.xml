@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<club xmlns="http://atletismo.example/club"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://atletismo.example/club atletismo.xsd">
+
+  <!-- Error 1: licencia no cumple el patrón ATL-[0-9]{4} -->
+  <!-- Error 2: dni no cumple el patrón [0-9]{8}[A-Z] -->
+  <atleta licencia="AT-12" dni="1234A">
+    <nombre>Prueba Inválida</nombre>
+    <!-- Error 3: categoría 'senior' no existe en TipoCategoria -->
+    <categoria>senior</categoria>
+    <telefono>600000000</telefono>
+    <!-- Error 4: fecha en formato DD-MM-YYYY en vez de YYYY-MM-DD -->
+    <FechadeNacimiento>10-05-2000</FechadeNacimiento>
+    <!-- Error 5: dorsal 10000 supera maxInclusive="9999" -->
+    <dorsal>10000</dorsal>
+    <federado>true</federado>
+    <marcas>
+      <marca prueba="100m">
+        <Tiempo>12.00</Tiempo>
+        <Lugar>Madrid</Lugar>
+        <Fecha>2026-05-01</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+</club>

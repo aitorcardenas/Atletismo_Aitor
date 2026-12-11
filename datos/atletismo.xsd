@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema"
+           targetNamespace="http://atletismo.example/club"
+           xmlns="http://atletismo.example/club"
+           elementFormDefault="qualified">
+
+  <!-- Licencia federativa de los atletas -->
+  <xs:simpleType name="TipoLicencia">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="ATL-[0-9]{4}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- DNI de los atletas -->
+  <xs:simpleType name="TipoDNI">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="[0-9]{8}[A-Z]"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Selección de categoría -->
+  <xs:simpleType name="TipoCategoria">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="sub12"/>
+      <xs:enumeration value="sub14"/>
+      <xs:enumeration value="sub16"/>
+      <xs:enumeration value="sub18"/>
+      <xs:enumeration value="sub20"/>
+      <xs:enumeration value="sub23"/>
+      <xs:enumeration value="absoluto"/>
+      <xs:enumeration value="veterano"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Rango numérico del dorsal -->
+  <xs:simpleType name="TipoDorsal">
+    <xs:restriction base="xs:integer">
+      <xs:minInclusive value="1"/>
+      <xs:maxInclusive value="9999"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <!-- Marca del atleta en una prueba -->
+  <xs:complexType name="TipoMarca">
+    <xs:sequence>
+      <xs:element name="Tiempo" type="xs:decimal" minOccurs="0"/>
+      <xs:element name="Distancia" type="xs:decimal" minOccurs="0"/>
+      <xs:element name="Lugar" type="xs:string"/>
+      <xs:element name="Fecha" type="xs:date"/>
+    </xs:sequence>
+    <xs:attribute name="prueba" type="xs:string" use="required"/>
+  </xs:complexType>
+
+  <!-- Datos de cada atleta del club -->
+  <xs:complexType name="TipoAtleta">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="categoria" type="TipoCategoria"/>
+      <xs:element name="telefono" minOccurs="0">
+        <xs:simpleType>
+          <xs:restriction base="xs:string">
+            <xs:pattern value="[0-9]{9}"/>
+          </xs:restriction>
+        </xs:simpleType>
+      </xs:element>
+      <xs:element name="FechadeNacimiento" type="xs:date"/>
+      <xs:element name="dorsal" type="TipoDorsal"/>
+      <xs:element name="federado" type="xs:boolean"/>
+      <xs:element name="web" type="xs:anyURI" minOccurs="0"/>
+      <xs:element name="marcas">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="marca" type="TipoMarca" minOccurs="0" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="licencia" type="TipoLicencia" use="required"/>
+    <xs:attribute name="dni" type="TipoDNI" use="required"/>
+  </xs:complexType>
+
+  <!-- Elemento raíz: acepta de 1 a muchos atletas -->
+  <xs:element name="club">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="atleta" type="TipoAtleta" minOccurs="1" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+</xs:schema>

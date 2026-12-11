@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Esquema del inventario de material de Senderos del Sur (corregido) -->
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="inventario">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element name="material" type="tipoMaterial" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+
+  <xs:complexType name="tipoMaterial">
+    <xs:sequence>
+      <xs:element name="nombre" type="xs:string"/>
+      <xs:element name="categoria" type="tipoCategoria"/>
+      <xs:element name="cantidad" type="tipoCantidad"/>
+      <xs:element name="precio" type="tipoPrecio"/>
+      <xs:element name="fechaCompra" type="xs:date"/>
+      <xs:element name="accesorios">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element name="accesorio" type="xs:string" maxOccurs="unbounded"/>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+    <xs:attribute name="codigo" type="tipoCodigo" use="required"/>
+    <xs:attribute name="estado" type="tipoEstado" use="required"/>
+  </xs:complexType>
+
+  <xs:simpleType name="tipoCodigo">
+    <xs:restriction base="xs:string">
+      <xs:pattern value="MAT-[0-9]{3}"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoEstado">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="bueno"/>
+      <xs:enumeration value="revisar"/>
+      <xs:enumeration value="deteriorado"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoCategoria">
+    <xs:restriction base="xs:string">
+      <xs:enumeration value="orientacion"/>
+      <xs:enumeration value="seguridad"/>
+      <xs:enumeration value="acampada"/>
+      <xs:enumeration value="escalada"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoCantidad">
+    <xs:restriction base="xs:positiveInteger">
+      <xs:maxInclusive value="50"/>
+    </xs:restriction>
+  </xs:simpleType>
+
+  <xs:simpleType name="tipoPrecio">
+    <xs:restriction base="xs:decimal">
+      <xs:minInclusive value="0"/>
+      <xs:fractionDigits value="2"/>
+    </xs:restriction>
+  </xs:simpleType>
+</xs:schema>

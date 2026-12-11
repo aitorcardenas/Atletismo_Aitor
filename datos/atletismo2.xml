@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<club xmlns="http://atletismo.example/club"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://atletismo.example/club atletismo.xsd">
+
+  <atleta licencia="ATL-0201" dni="44556677D">
+    <nombre>Javier Moreno Gil</nombre>
+    <categoria>veterano</categoria>
+    <telefono>633444555</telefono>
+    <FechadeNacimiento>1982-11-05</FechadeNacimiento>
+    <dorsal>501</dorsal>
+    <federado>true</federado>
+    <web>https://javiermoreno.example/maraton</web>
+    <marcas>
+      <marca prueba="10000m">
+        <Tiempo>1945.20</Tiempo>
+        <Lugar>Bilbao</Lugar>
+        <Fecha>2026-02-14</Fecha>
+      </marca>
+      <marca prueba="5000m">
+        <Tiempo>940.10</Tiempo>
+        <Lugar>Santander</Lugar>
+        <Fecha>2026-04-04</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+
+  <atleta licencia="ATL-0202" dni="55667788E">
+    <nombre>Paula Jiménez Ortega</nombre>
+    <categoria>sub18</categoria>
+    <telefono>644555666</telefono>
+    <FechadeNacimiento>2009-07-12</FechadeNacimiento>
+    <dorsal>88</dorsal>
+    <federado>true</federado>
+    <marcas>
+      <marca prueba="400m vallas">
+        <Tiempo>62.80</Tiempo>
+        <Lugar>Málaga</Lugar>
+        <Fecha>2026-05-22</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+
+  <atleta licencia="ATL-0203" dni="66778899F">
+    <nombre>Hugo Navarro Blanco</nombre>
+    <categoria>sub12</categoria>
+    <telefono>655666777</telefono>
+    <FechadeNacimiento>2015-09-03</FechadeNacimiento>
+    <dorsal>910</dorsal>
+    <federado>false</federado>
+    <marcas/>
+  </atleta>
+</club>

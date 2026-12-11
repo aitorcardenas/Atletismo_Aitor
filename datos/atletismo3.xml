@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<club xmlns="http://atletismo.example/club"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://atletismo.example/club atletismo.xsd">
+
+  <atleta licencia="ATL-0001" dni="20954476G">
+    <nombre>Aitor Cárdenas Rojano</nombre>
+    <categoria>sub18</categoria>
+    <telefono>666444555</telefono>
+    <FechadeNacimiento>2008-07-31</FechadeNacimiento>
+    <dorsal>45</dorsal>
+    <federado>true</federado>
+    <marcas>
+      <marca prueba="3000m">
+        <Tiempo>8.45</Tiempo>
+        <Lugar>Antequera</Lugar>
+        <Fecha>2025-11-12</Fecha>
+      </marca>
+      <marca prueba="10000">
+        <Tiempo>34.09</Tiempo>
+        <Lugar>Jaen</Lugar>
+        <Fecha>2026-01-12</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+
+  <atleta licencia="ATL-0002" dni="12345678I">
+    <nombre>Rebeca Torres</nombre>
+    <categoria>sub18</categoria>
+    <FechadeNacimiento>2009-10-21</FechadeNacimiento>
+    <dorsal>675</dorsal>
+    <federado>true</federado>
+    <marcas>
+      <marca prueba="Triple Salto">
+        <Distancia>12.03</Distancia>
+        <Lugar>Castellón</Lugar>
+        <Fecha>2026-06-27</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+</club>

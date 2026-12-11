@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Inventario de material de Senderos del Sur (corregido) -->
+<inventario xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+            xsi:noNamespaceSchemaLocation="inventario.xsd">
+  <material codigo="MAT-001" estado="bueno">
+    <nombre>Brújula de placa</nombre>
+    <categoria>orientacion</categoria>
+    <cantidad>12</cantidad>
+    <precio>18.50</precio>
+    <fechaCompra>2024-09-10</fechaCompra>
+    <accesorios>
+      <accesorio>Cordón</accesorio>
+      <accesorio>Funda</accesorio>
+    </accesorios>
+  </material>
+
+  <material codigo="MAT-002" estado="revisar">
+    <nombre>Casco de escalada</nombre>
+    <categoria>escalada</categoria>
+    <cantidad>8</cantidad>
+    <precio>54.90</precio>
+    <fechaCompra>2023-05-02</fechaCompra>
+    <accesorios>
+      <accesorio>Clip para frontal</accesorio>
+      <accesorio>Bolsa &amp; mosquetón</accesorio>
+    </accesorios>
+  </material>
+
+  <material codigo="MAT-003" estado="bueno">
+    <nombre>GPS de mano</nombre>
+    <categoria>orientacion</categoria>
+    <cantidad>3</cantidad>
+    <precio>249.00</precio>
+    <fechaCompra>2022-11-20</fechaCompra>
+    <accesorios>
+      <accesorio>Cable USB</accesorio>
+      <accesorio>Funda</accesorio>
+      <accesorio>Mosquetón</accesorio>
+    </accesorios>
+  </material>
+
+  <material codigo="MAT-004" estado="deteriorado">
+    <nombre>Tienda de campaña 2 plazas</nombre>
+    <categoria>acampada</categoria>
+    <cantidad>5</cantidad>
+    <precio>129.99</precio>
+    <fechaCompra>2021-06-15</fechaCompra>
+    <accesorios>
+      <accesorio>Piquetas</accesorio>
+      <accesorio>Bolsa de transporte</accesorio>
+    </accesorios>
+  </material>
+
+  <material codigo="MAT-005" estado="bueno">
+    <nombre>Botiquín de montaña</nombre>
+    <categoria>seguridad</categoria>
+    <cantidad>4</cantidad>
+    <precio>35.00</precio>
+    <fechaCompra>2025-01-08</fechaCompra>
+    <accesorios>
+      <accesorio>Manta térmica</accesorio>
+      <accesorio>Silbato</accesorio>
+    </accesorios>
+  </material>
+</inventario>

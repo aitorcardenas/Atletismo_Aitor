@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Formulario de Atletas - Club de Atletismo</title>
+</head>
+<body>
+  <header>
+    <h1>Alta de Atletas y Marcas</h1>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="formulario.html">Formulario</a></li>
+      <li><a href="listas.html">Listas</a></li>
+      <li><a href="tabla.html">Tabla</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <form method="get" action="formulario.html">
+      <fieldset>
+        <legend>Atleta 1</legend>
+
+        <p>
+          <label>Licencia (ATL-0000):
+            <input name="licencia" type="text" pattern="ATL-[0-9]{4}" required>
+          </label>
+        </p>
+        <p>
+          <label>DNI (8 números y letra mayúscula):
+            <input name="dni" type="text" pattern="[0-9]{8}[A-Z]" required>
+          </label>
+        </p>
+        <p>
+          <label>Nombre completo:
+            <input name="nombre" type="text" required>
+          </label>
+        </p>
+        <p>
+          <label>Categoría:
+            <select name="categoria" required>
+              <option value="">-- Selecciona --</option>
+              <option value="sub12">sub12</option>
+              <option value="sub14">sub14</option>
+              <option value="sub16">sub16</option>
+              <option value="sub18">sub18</option>
+              <option value="sub20">sub20</option>
+              <option value="sub23">sub23</option>
+              <option value="absoluto">absoluto</option>
+              <option value="veterano">veterano</option>
+            </select>
+          </label>
+        </p>
+        <p>
+          <label>Teléfono (opcional, 9 dígitos):
+            <input name="telefono" type="tel" pattern="[0-9]{9}">
+          </label>
+        </p>
+        <p>
+          <label>Fecha de nacimiento:
+            <input name="FechadeNacimiento" type="date" required>
+          </label>
+        </p>
+        <p>
+          <label>Dorsal (1-9999):
+            <input name="dorsal" type="number" min="1" max="9999" step="1" required>
+          </label>
+        </p>
+        <p>
+          <label>¿Está federado?
+            <input name="federado" type="checkbox" value="true">
+          </label>
+        </p>
+        <p>
+          <label>Web personal (opcional):
+            <input name="web" type="url">
+          </label>
+        </p>
+
+        <fieldset>
+          <legend>Marca 1 (Atleta 1)</legend>
+          <p>
+            <label>Prueba:
+              <input name="prueba" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Tiempo (segundos):
+              <input name="Tiempo" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Distancia (metros):
+              <input name="Distancia" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Lugar:
+              <input name="Lugar" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Fecha de la marca:
+              <input name="Fecha" type="date" required>
+            </label>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Marca 2 (Atleta 1)</legend>
+          <p>
+            <label>Prueba:
+              <input name="prueba" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Tiempo (segundos):
+              <input name="Tiempo" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Distancia (metros):
+              <input name="Distancia" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Lugar:
+              <input name="Lugar" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Fecha de la marca:
+              <input name="Fecha" type="date" required>
+            </label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <fieldset>
+        <legend>Atleta 2</legend>
+
+        <p>
+          <label>Licencia (ATL-0000):
+            <input name="licencia" type="text" pattern="ATL-[0-9]{4}" required>
+          </label>
+        </p>
+        <p>
+          <label>DNI (8 números y letra mayúscula):
+            <input name="dni" type="text" pattern="[0-9]{8}[A-Z]" required>
+          </label>
+        </p>
+        <p>
+          <label>Nombre completo:
+            <input name="nombre" type="text" required>
+          </label>
+        </p>
+        <p>
+          <label>Categoría:
+            <select name="categoria" required>
+              <option value="">-- Selecciona --</option>
+              <option value="sub12">sub12</option>
+              <option value="sub14">sub14</option>
+              <option value="sub16">sub16</option>
+              <option value="sub18">sub18</option>
+              <option value="sub20">sub20</option>
+              <option value="sub23">sub23</option>
+              <option value="absoluto">absoluto</option>
+              <option value="veterano">veterano</option>
+            </select>
+          </label>
+        </p>
+        <p>
+          <label>Teléfono (opcional, 9 dígitos):
+            <input name="telefono" type="tel" pattern="[0-9]{9}">
+          </label>
+        </p>
+        <p>
+          <label>Fecha de nacimiento:
+            <input name="FechadeNacimiento" type="date" required>
+          </label>
+        </p>
+        <p>
+          <label>Dorsal (1-9999):
+            <input name="dorsal" type="number" min="1" max="9999" step="1" required>
+          </label>
+        </p>
+        <p>
+          <label>¿Está federado?
+            <input name="federado" type="checkbox" value="true">
+          </label>
+        </p>
+        <p>
+          <label>Web personal (opcional):
+            <input name="web" type="url">
+          </label>
+        </p>
+
+        <fieldset>
+          <legend>Marca 1 (Atleta 2)</legend>
+          <p>
+            <label>Prueba:
+              <input name="prueba" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Tiempo (segundos):
+              <input name="Tiempo" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Distancia (metros):
+              <input name="Distancia" type="number" step="0.01" min="0">
+            </label>
+          </p>
+          <p>
+            <label>Lugar:
+              <input name="Lugar" type="text" required>
+            </label>
+          </p>
+          <p>
+            <label>Fecha de la marca:
+              <input name="Fecha" type="date" required>
+            </label>
+          </p>
+        </fieldset>
+      </fieldset>
+
+      <p>
+        <input type="submit" value="Enviar datos">
+        <input type="reset" value="Limpiar formulario">
+      </p>
+    </form>
+  </main>
+
+  <footer>
+    <p>Práctica LMSGI — Formulario del Club de Atletismo</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Primer fichero de ejemplo: atletas de pista y fondo -->
+<club xmlns="http://atletismo.example/club"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://atletismo.example/club atletismo.xsd">
+
+  <atleta licencia="ATL-0101" dni="12345678A">
+    <nombre>Elena Sanz Pérez &amp; Club Pista</nombre>
+    <categoria>absoluto</categoria>
+    <telefono>600111222</telefono>
+    <FechadeNacimiento>1999-03-15</FechadeNacimiento>
+    <dorsal>12</dorsal>
+    <federado>true</federado>
+    <web>https://elenasanz.example/atletismo</web>
+    <marcas>
+      <marca prueba="100m lisos">
+        <Tiempo>11.92</Tiempo>
+        <Lugar>Madrid</Lugar>
+        <Fecha>2026-05-10</Fecha>
+      </marca>
+      <marca prueba="200m lisos">
+        <Tiempo>24.30</Tiempo>
+        <Lugar>Zaragoza</Lugar>
+        <Fecha>2026-06-01</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+
+  <atleta licencia="ATL-0102" dni="23456789B">
+    <nombre>Marcos Vidal Torres</nombre>
+    <categoria>sub23</categoria>
+    <telefono>611222333</telefono>
+    <FechadeNacimiento>2004-08-21</FechadeNacimiento>
+    <dorsal>45</dorsal>
+    <federado>true</federado>
+    <marcas>
+      <marca prueba="800m">
+        <Tiempo>110.45</Tiempo>
+        <Lugar>Valencia</Lugar>
+        <Fecha>2026-04-19</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+
+  <atleta licencia="ATL-0103" dni="34567890C">
+    <nombre>Sofía Herrera León</nombre>
+    <categoria>sub16</categoria>
+    <telefono>622333444</telefono>
+    <FechadeNacimiento>2011-01-30</FechadeNacimiento>
+    <dorsal>308</dorsal>
+    <federado>false</federado>
+    <marcas>
+      <marca prueba="Salto de longitud">
+        <Tiempo>5.12</Tiempo>
+        <Lugar>Sevilla</Lugar>
+        <Fecha>2026-03-28</Fecha>
+      </marca>
+    </marcas>
+  </atleta>
+</club>
